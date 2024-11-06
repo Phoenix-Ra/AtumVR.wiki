@@ -29,4 +29,6 @@ To achieve this, the project is guided by the following principles:
 
 - **Addon-Friendly:** Designed to be highly modifiable by addons (e.g., GUI, movement, networking, etc.).
 
+- **VR-Focused:** Recognizes that Minecraft Java is primarily developed for PC, and some features may not translate seamlessly to VR. Where necessary, features are fully rewritten to ensure they provide good VR player experience, such as the GUI and player interactions.
+
 
