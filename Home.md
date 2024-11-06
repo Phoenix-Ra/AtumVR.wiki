@@ -13,7 +13,7 @@ That is understandable due to the nature of prolonged development cycles and evo
 MCVR addresses these challenges by providing a fresh, streamlined approach to VR gameplay and modding in Minecraft.
 
 
-### Project objectives
+### Project principles
 
 The project aims to provide Minecraft VR developers with a core mod 
 that is both easily modifiable and extendable with addons, 
