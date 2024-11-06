@@ -14,6 +14,7 @@ MCVR addresses these challenges by providing a fresh, streamlined approach to VR
 
 
 ### Project objectives
+
 The project aims to provide Minecraft VR developers with a core mod 
 that is both easily modifiable and extendable with addons, 
 while also enhancing the overall experience for VR players.
