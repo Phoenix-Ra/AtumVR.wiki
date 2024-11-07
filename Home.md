@@ -55,7 +55,9 @@ If you are enthusiastic VR developer and want to contribute to this project, ple
 
 # Plans
 
-**Short-term(1-2 months):**
+## Short-term:
+
+(1-2 months)
 
 - Many tests. Make the mod stable functioning on both servers and clients
 
@@ -68,7 +70,7 @@ The special library for overlays has to be made to unlink its rendering from min
 
 Besides that, the new rendering approach I implemented for whole minecraft is still having some issues (with entities as I found, might be smth else as well)
 
-**Long-Term:**
+## Long-Term:
 
 - Get rid of left legacy Vivecraft code
 
