@@ -1,8 +1,8 @@
 
-- [**Home**](https://github.com/Phoenix-Ra/AtumVR/wiki)
+- [Home](https://github.com/Phoenix-Ra/AtumVR/wiki)
 
-- [**For players**](https://github.com/Phoenix-Ra/AtumVR/wiki/For-players)
+- [For players](https://github.com/Phoenix-Ra/AtumVR/wiki/For-players)
 
-- [**For developers**](https://github.com/Phoenix-Ra/AtumVR/wiki/For-developers)
+- [For developers](https://github.com/Phoenix-Ra/AtumVR/wiki/For-developers)
 
-- [**FAQ**](https://github.com/Phoenix-Ra/AtumVR/wiki/FAQ)
+- [FAQ](https://github.com/Phoenix-Ra/AtumVR/wiki/FAQ)
