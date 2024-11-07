@@ -84,7 +84,7 @@ I expect it to be completely removed and replaced within 6 months.
 
 - **Add Mixed Reality feature**
 
-- **Add OpenXR suuport**
+- **Add OpenXR support**
 
 - **Make a unique main menu room**
 
