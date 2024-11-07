@@ -57,13 +57,13 @@ If you are enthusiastic VR developer and want to contribute to this project, ple
 
 ## Short-term:
 
-(1-2 months)
+(November 2024 - January 2025)
 
-- Many tests. Make the mod stable functioning on both servers and clients
+- **Many tests.** Make the mod stable functioning on both servers and clients
 
-- Further work on improving an API and whole project code.
+- **Further work on improving an API and whole project code.**
 
-- Optimization. 
+- **Optimization. **
 
 Current rendering approach of GUIs is bad, noticably affecting perfomance when more than 3 overlays active at once.
 The special library for overlays has to be made to unlink its rendering from minecraft screen feature.
@@ -72,18 +72,18 @@ Besides that, the new rendering approach I implemented for whole minecraft is st
 
 ## Long-Term:
 
-- Get rid of left legacy Vivecraft code
+- **Get rid of left legacy Vivecraft code**
 
 I started this mod from Vivecraft basis, but I rewrote and removed so much, that Vivecraft code what still wasn't touched is considered as a legacy and not aligning with project principles. 
 
 I expect it to be completely removed and replaced within 6 months.
 
-- Add Seated mode feature
+- **Add Seated mode feature**
 
-- Add Mixed Reality feature
+- **Add Mixed Reality feature**
 
-- Add OpenXR suuport
+- **Add OpenXR suuport**
 
-- Make a unique main menu room
+- **Make a unique main menu room**
 
-- Rework VR player entity model (how you see other VR players)
+- **Rework VR player entity model** (how you see other VR players)
