@@ -17,7 +17,7 @@ Current version works only on **SteamVR**
 
 For 7 November:
 
-- The most stable controllers are **knuckles**, testers needed for other types to make them also stable.
+- The most stable controllers are **knuckles**. Testers needed for other types.
 
 - the most stable headset is **Valve Index**. Other headsets wasn't almost tested. 
 
