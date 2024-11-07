@@ -74,18 +74,18 @@ Besides that, the new rendering approach I implemented for whole minecraft is st
 
 (2025 year)
 
-- **Get rid of left legacy Vivecraft code**
+- [ ] **Get rid of left legacy Vivecraft code**
 
 I started this mod from Vivecraft basis, but I rewrote and removed so much, that Vivecraft code what still wasn't touched is considered as a legacy and not aligning with project principles. 
 
 I expect it to be completely removed and replaced within 6 months.
 
-- **Add Seated mode feature**
+- [ ] **Add Seated mode feature**
 
-- **Add Mixed Reality feature**
+- [ ] **Add Mixed Reality feature**
 
-- **Add OpenXR support**
+- [ ] **Add OpenXR support**
 
-- **Make a unique main menu room**
+- [ ] **Make a unique main menu room**
 
-- **Rework VR player entity model** (how you see other VR players)
+- [ ] **Rework VR player entity model** (how you see other VR players)
