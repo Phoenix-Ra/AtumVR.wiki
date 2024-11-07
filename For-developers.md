@@ -31,4 +31,22 @@ Now you can override "onAddonEnable" and place there a code that will modify the
 I suggest you to put there the initialization of your major mod classes. 
 
 
-# Modifiable features
+# Modifiable parts
+On this section you gonna find info about MCVR parts that can be easily modified by addons.
+
+Although, you can still make modifications via mixin, if the part you are looking for, currently is not supported by addons
+
+## GUI
+....
+
+## VR input
+
+....
+
+## Rendering
+
+....
+
+## Network
+
+....
