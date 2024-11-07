@@ -2,39 +2,39 @@
 
 ## build.gradle
 
-There are only 2 major things you need to do, everything else is up to you:
+There are only two main steps you need to complete, and the rest is up to your development needs:
 
-- Add MCVR jar file to the project folder, then make it as a dependency.
+- Add the MCVR JAR file to your project folder and set it as a dependency.
 
-- Use official Mojang Mappings.
+- Use the official Mojang Mappings.
 
 
 ## Main Class
 
-To access full API functionality, you need to create a VR addon:
+To access the full API functionality, you need to create and register a VR addon:
 
 - Create your main class
 
-- Add "VRAddon" class as an implementation for your main class
+- Implement the "VRAddon" class in your main class.
 
-- Override method that is called once your mod is initialized by the mod loader (forge/fabric).
+- Override the method that is called when your mod is initialized by the mod loader (Forge/Fabric).
 
-You need to add the following code for this method:
+Include the following code within this method:
 `VRAPI.prepareAddon(
                 this
         );`
 
-- Overrride "getAddonId" method and put the id of your mod there.
+- Overrride "getAddonId" method and provide the ID of your mod.
 
-Done!
-Now you can override "onAddonEnable" and place there a code that will modify the MCVR.
-I suggest you to put there the initialization of your major mod classes. 
+**Done!**
+Now you can override "onAddonEnable" method and add any code that will modify MCVR as needed. 
+It is recommended to initialize your main mod classes here.
 
 
 # Modifiable parts
-On this section you gonna find info about MCVR parts that can be easily modified by addons.
+In this section, you will find information about which MCVR parts can be easily modified by addons.
 
-Although, you can still make modifications via mixin, if the part you are looking for, currently is not supported by addons
+Note: For any part not currently supported by addons, you can still make modifications using Mixins.
 
 ## GUI
 ....
@@ -53,6 +53,8 @@ Although, you can still make modifications via mixin, if the part you are lookin
 
 
 # VR data
+
+MCVR receives data from the VR system and converts it into a structured format for ease of use. This section provides detailed explanations.
 
 ## Raw data
 
