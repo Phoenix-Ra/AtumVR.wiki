@@ -1,4 +1,4 @@
-WIKI in development, some topics might not be finished or missing
+**_WIKI is in a development, some topics might not be finished or missing_**
 
 ## What is MCVR?
 
