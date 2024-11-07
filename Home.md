@@ -72,6 +72,8 @@ Besides that, the new rendering approach I implemented for whole minecraft is st
 
 ## Long-Term:
 
+(2025 year)
+
 - **Get rid of left legacy Vivecraft code**
 
 I started this mod from Vivecraft basis, but I rewrote and removed so much, that Vivecraft code what still wasn't touched is considered as a legacy and not aligning with project principles. 
