@@ -31,4 +31,43 @@ To achieve this, the project is guided by the following principles:
 
 - **VR-Focused:** Recognizes that Minecraft Java is primarily developed for PC, and some features may not translate seamlessly to VR. Where necessary, features are fully rewritten to ensure they provide good VR player experience, such as the GUI and player interactions.
 
+### Current state
 
+MCVR is in an open beta development stage.
+
+While the core functionality has been implemented, 
+it wasn't tested enough. 
+
+Because I solo-developed such a big mod to the current state, I recognize that there may be various minor in-game issues 
+and areas of the code that require further refinement to fully meet the project’s principles.
+
+If you are enthusiastic VR developer and want to contribute to this project, please contact me on [Discord](https://discord.gg/wJX8sTDEdx)
+
+### Plans
+
+**Short-term(1-2 months):**
+
+- Many tests. Make the mod stable functioning on both servers and clients
+
+- Further work on improving an API and whole project code.
+
+- Optimization. 
+
+Current rendering approach of GUIs is bad, noticably affecting perfomance when more than 3 overlays active at once.
+The special library for overlays has to be made to unlink its rendering from minecraft screen feature.
+
+Besides that, the new rendering approach I implemented for whole minecraft is still having some issues (with entities as I found, might be smth else as well)
+
+**Long-Term:**
+
+- Get rid of left legacy code from Vivecraft
+
+I started this mod from Vivecraft basis, but I rewrote and removed so much, that Vivecraft code what still wasn't touched is considered as a legacy and not aligning with project principles. 
+
+I expect it to be completely removed and replaced within 6 months.
+
+- Add Seated mode feature
+
+- Add Mixed Reality feature
+
+- Add OpenXR suuport
