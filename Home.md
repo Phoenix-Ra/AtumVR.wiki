@@ -59,11 +59,11 @@ If you are enthusiastic VR developer and want to contribute to this project, ple
 
 (November 2024 - January 2025)
 
-- **Many tests.** Make the mod stable functioning on both servers and clients
+- [ ] **Make the mod stable functioning on both servers and clients** (Many tests)
 
-- **Further work on improving an API and whole project code.**
+- [ ] **Further work on improving an API and whole project code.**
 
-- **Optimization.**
+- [ ] **Optimization.**
 
 Current rendering approach of GUIs is bad, noticably affecting perfomance when more than 3 overlays active at once.
 The special library for overlays has to be made to unlink its rendering from minecraft screen feature.
