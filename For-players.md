@@ -1,4 +1,4 @@
-# How to add MCVR
+# How to add MCVR mod
 
 ...
 
