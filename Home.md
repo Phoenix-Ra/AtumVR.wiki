@@ -75,3 +75,5 @@ I expect it to be completely removed and replaced within 6 months.
 - Add OpenXR suuport
 
 - Make a unique main menu room
+
+- Rework VR player entity model (how you see other VR players)
