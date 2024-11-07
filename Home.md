@@ -1,9 +1,9 @@
-### What is MCVR?
+## What is MCVR?
 
 MCVR is a mod for Minecraft Java, designed to work with both Forge and Fabric, 
 that brings the full Minecraft experience into Virtual Reality (VR).
 
-### Why MCVR?
+## Why MCVR?
 
 Current popular VR mods often come with legacy codebases that, while functional, may be messy making it difficult to modify for other projects needs
 and lacking modern approaches to features seen in todayâ€™s VR games. 
@@ -13,7 +13,7 @@ That is understandable due to the nature of prolonged development cycles and evo
 MCVR addresses these challenges by providing a fresh, streamlined approach to VR gameplay and modding in Minecraft.
 
 
-### Project principles
+## Project principles
 
 The project aims to provide Minecraft VR developers with a core mod 
 that is both easily modifiable and extendable with addons, 
@@ -31,7 +31,7 @@ To achieve this, the project is guided by the following principles:
 
 - **VR-Focused:** Recognizes that Minecraft Java is primarily developed for PC, and some features may not translate seamlessly to VR. Where necessary, features are fully rewritten to ensure they provide good VR player experience, such as the GUI and player interactions.
 
-### Current state
+## Current state
 
 MCVR is in an open beta development stage.
 
@@ -43,7 +43,7 @@ and areas of the code that require further refinement to fully meet the projectâ
 
 If you are enthusiastic VR developer and want to contribute to this project, please contact me on [Discord](https://discord.gg/wJX8sTDEdx)
 
-### Plans
+## Plans
 
 **Short-term(1-2 months):**
 
