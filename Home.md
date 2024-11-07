@@ -1,5 +1,13 @@
 **_WIKI is in a development, some topics might not be finished or missing_**
 
+## Contents
+
+1. [What is MCVR?](https://github.com/Phoenix-Ra/AtumVR/wiki#what-is-mcvr)
+2. [Why MCVR?](https://github.com/Phoenix-Ra/AtumVR/wiki#why-mcvr)
+3. [Project Principles](https://github.com/Phoenix-Ra/AtumVR/wiki#project-principles)
+4. [Current State](https://github.com/Phoenix-Ra/AtumVR/wiki#current-state)
+5. [Plans](https://github.com/Phoenix-Ra/AtumVR/wiki#plans)
+
 ## What is MCVR?
 
 MCVR is a mod for Minecraft Java, designed to work with both Forge and Fabric, 
