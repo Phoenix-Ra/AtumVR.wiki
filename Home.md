@@ -1,3 +1,5 @@
+WIKI in development, some topics might not be finished or missing
+
 ## What is MCVR?
 
 MCVR is a mod for Minecraft Java, designed to work with both Forge and Fabric, 
