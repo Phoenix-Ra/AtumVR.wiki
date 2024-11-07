@@ -63,7 +63,7 @@ If you are enthusiastic VR developer and want to contribute to this project, ple
 
 - [ ] **Further work on improving an API and whole project code.**
 
-- [ ] **Optimization.**
+- [ ] **Fix Optimization.**
 
 Current rendering approach of GUIs is bad, noticably affecting perfomance when more than 3 overlays active at once.
 The special library for overlays has to be made to unlink its rendering from minecraft screen feature.
