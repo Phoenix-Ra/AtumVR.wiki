@@ -65,37 +65,3 @@ and areas of the code that require further refinement to fully meet the projectâ
 
 If you are enthusiastic VR developer and want to contribute to this project, please contact me on [Discord](https://discord.gg/wJX8sTDEdx)
 
-# Plans
-
-## Short-term:
-
-(November 2024 - January 2025)
-
-- [ ] **Make the mod stable functioning on both servers and clients** (Many tests)
-
-- [ ] **Further work on improving an API and whole project code.**
-
-- [ ] **Fix Overlays Optimization.**
-
-Current rendering approach of Overlays is bad, noticably affecting perfomance when more than 3 overlays active at once.
-The special library for overlays has to be made to unlink its rendering from minecraft screen feature.
-
-## Long-Term:
-
-(2025 year)
-
-- [ ] **Get rid of left legacy Vivecraft code**
-
-I started this mod from Vivecraft basis, but I rewrote and removed so much, that Vivecraft code what still wasn't touched is considered as a legacy and not aligning with project principles. 
-
-I expect it to be completely removed and replaced within 6 months.
-
-- [ ] **Add Seated mode feature**
-
-- [ ] **Add Mixed Reality feature**
-
-- [ ] **Add OpenXR support**
-
-- [ ] **Make a unique main menu room**
-
-- [ ] **Rework VR player entity model** (how you see other VR players)
