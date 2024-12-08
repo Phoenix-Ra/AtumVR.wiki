@@ -15,13 +15,7 @@ that brings the full Minecraft experience into Virtual Reality (VR).
 
 Current version works only on **SteamVR**
 
-For 7 November:
-
-- The most stable controllers are **knuckles**. Testers needed for other types.
-
-- the most stable headset is **Valve Index**. Other headsets wasn't almost tested. 
-
-- Oculus and Bigscreen Beyond not working. That is planned to be fixed soon.
+- The most stable controllers are **knuckles** and **oculus**. Testers needed for other types.
 
 If you can help with tests, please message on [Discord](https://discord.gg/wJX8sTDEdx)
 
