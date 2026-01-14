@@ -4,7 +4,6 @@
 
 1. [What is AtumVR?](https://github.com/Phoenix-Ra/AtumVR/wiki#what-is-atumvr)
 2. [Current State](https://github.com/Phoenix-Ra/AtumVR/wiki#current-state)
-3. [Plans](https://github.com/Phoenix-Ra/AtumVR/wiki#plans)
 
 # What is AtumVR?
 
