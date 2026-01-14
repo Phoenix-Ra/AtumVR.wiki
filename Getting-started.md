@@ -3,7 +3,7 @@
 
 ## Basics
 
-- [Basics](https://github.com/Phoenix-Ra/AtumVR/wiki/Library-Structure)
+- [Basics](https://github.com/Phoenix-Ra/AtumVR/wiki/Basics)
 
 - [Rendering Basics](https://github.com/Phoenix-Ra/AtumVR/wiki/Rendering-Basics)
 
