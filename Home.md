@@ -1,61 +1,24 @@
-**_WIKI is in a development, some topics might not be finished or missing_**
+**_This wiki is under development. Some topics may be incomplete or missing._**
 
 # Contents
 
-1. [What is MCVR?](https://github.com/Phoenix-Ra/AtumVR/wiki#what-is-mcvr)
-2. [Why MCVR?](https://github.com/Phoenix-Ra/AtumVR/wiki#why-mcvr)
-3. [Project Principles](https://github.com/Phoenix-Ra/AtumVR/wiki#project-principles)
-4. [Current State](https://github.com/Phoenix-Ra/AtumVR/wiki#current-state)
-5. [Plans](https://github.com/Phoenix-Ra/AtumVR/wiki#plans)
+1. [What is AtumVR?](https://github.com/Phoenix-Ra/AtumVR/wiki#what-is-atumvr)
+2. [Current State](https://github.com/Phoenix-Ra/AtumVR/wiki#current-state)
+3. [Plans](https://github.com/Phoenix-Ra/AtumVR/wiki#plans)
 
-# What is MCVR?
+# What is AtumVR?
 
-MCVR is a mod for Minecraft Java, designed to work with both Forge and Fabric, 
-that brings the full Minecraft experience into Virtual Reality (VR).
+AtumVR is a Java library that simplifies VR game development in Java. It can be used either:
 
-Current version works only on **SteamVR**
+- directly in a Java-based game, or
+- to add VR support to an existing game via a mod (when the game/modding platform allows it).
 
-- The most stable controllers are **knuckles** and **oculus**. Testers needed for other types.
+AtumVR uses **LWJGL** to access native VR APIs and currently supports **OpenXR only**.
 
-If you can help with tests, please message on [Discord](https://discord.gg/wJX8sTDEdx)
+This project is **not a full game engine**. Instead, it is intended to be a VR integration layer you can plug into your own engine or framework—so you don’t have to wrestle with low-level VR APIs directly.
 
-# Why MCVR?
+# Current State
 
-Current popular VR mods often come with legacy codebases that, while functional, may be messy making it difficult to modify for other projects needs
-and lacking modern approaches to features seen in today’s VR games. 
+AtumVR is currently used primarily for developing **[Visor](https://github.com/VisorMod/Visor)** — a Minecraft mod that enables VR gameplay.
 
-That is understandable due to the nature of prolonged development cycles and evolving VR technology.
-
-MCVR addresses these challenges by providing a fresh, streamlined approach to VR gameplay and modding in Minecraft.
-
-
-# Project principles
-
-The project aims to provide Minecraft VR developers with a core mod 
-that is both easily modifiable and extendable with addons, 
-while also enhancing the overall experience for VR players.
-
-To achieve this, the project is guided by the following principles:
-
-- **Lightweight:** No unnecessary elements that increase complexity for either players or developers
-
-- **Vanilla-Based:** Avoids non-vanilla features to serve as a solid foundation for other projects.
-
-- **Readable Code:** Prioritizes easily understandable code and a clean architecture.
-
-- **Addon-Friendly:** Designed to be highly modifiable by addons (e.g., GUI, movement, networking, etc.).
-
-- **VR-Focused:** Recognizes that Minecraft Java is primarily developed for PC, and some features may not translate seamlessly to VR. Where necessary, features are fully rewritten to ensure they provide good VR player experience, such as the GUI and player interactions.
-
-# Current state
-
-MCVR is in an open beta development stage.
-
-While the core functionality has been implemented, 
-it wasn't tested enough. 
-
-Because I solo-developed such a big mod to the current state, I recognize that there may be various minor in-game issues 
-and areas of the code that require further refinement to fully meet the project’s principles.
-
-If you are enthusiastic VR developer and want to contribute to this project, please contact me on [Discord](https://discord.gg/wJX8sTDEdx)
-
+Until the major work on Visor is complete, AtumVR is in a maintenance-focused phase, and I’m not planning significant feature expansions (for example, **OpenVR** support).
