@@ -8,7 +8,7 @@
 
 # What is AtumVR?
 
-AtumVR is a Java library that simplifies VR game development in Java. It can be used either:
+AtumVR is a library that simplifies VR game development in Java. It can be used either:
 
 - directly in a Java-based game, or
 - to add VR support to an existing game via a mod (when the game/modding platform allows it).
