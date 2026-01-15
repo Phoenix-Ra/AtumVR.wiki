@@ -44,13 +44,16 @@ You’ll use it often, especially in applications that support both VR and non-V
 
 ### Implementing a provider
 
-To use AtumVR, you typically provide an implementation of `VRProvider` abstract class (XRProvider or OpenVRProvider(planned))  and wire it to your app’s rendering and input systems.
+To use AtumVR, you typically provide an implementation of `VRProvider` abstract class (XRProvider or OpenVRProvider(planned)) and wire it to your app
 
-For OpenXR applications, you can use the default implementations from the `core` module, for example:
+You will require to implement methods that create handler object for rendering, input and state, 
+based on abstract classes from "core" module:
 
 - `XRRenderer`
 - `XRInputHandler`
 - `XRState`
+
+Feel free to override any of their logic if needed
 
 ### Running the VR pipeline
 
