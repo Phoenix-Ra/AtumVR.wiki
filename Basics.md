@@ -1,7 +1,7 @@
 ## Contents
 
 1. [How library is organized](#how-library-is-organized)
-2. [Main class](#main-class)
+2. [Entry point](#entry-point)
 
 ## How library is organized
 
@@ -11,7 +11,7 @@ AtumVR is split into three Gradle modules:
 - **core** — The actual VR implementation and runtime logic.
 - **example** — A reference project to help you get started. You typically **should not** depend on this module.
 
-## Main class
+## Entry point
 
 The entry point of the library is `VRProvider`.
 
