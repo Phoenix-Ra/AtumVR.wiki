@@ -57,10 +57,10 @@ More details and integration examples are covered in the next pages of the **Sta
    After provider is initialized, call `syncState()` at the **very beginning** of your main loop.
 
 3. **When VR is active, call these methods in the following order**  
-   1. `syncState()`
-   2. `startFrame()`
-   3. `render()`
-   4. `postRender()`
+   1. `syncState()` - at the beginning of main loop
+   2. `startFrame()` - at the beginning of main loop
+   3. `render()` - somewhere during rendering stage in your main loop
+   4. `postRender()` - up to you, its optional
 
 ### Notes about `startFrame()`
 
