@@ -15,7 +15,7 @@ AtumVR is split into three Gradle modules:
 
 The entry point of the library is `VRProvider`.
 
-### `VRProvider` hierarchy
+### `VRProvider`
 
 AtumVR is designed around provider implementations:
 
@@ -31,7 +31,7 @@ AtumVR is designed around provider implementations:
 
 Your application integrates VR by creating a provider implementation based on XRProvider or OpenVRProvider(planned) and calling its pipeline methods in the correct order.
 
-### `VRState` hierarchy
+### `VRState`
 
 Each provider has an associated state object:
 
