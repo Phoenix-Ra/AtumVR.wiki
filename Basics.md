@@ -9,7 +9,7 @@ AtumVR is split into three Gradle modules:
 
 - **api** — Public-facing interfaces and structure. Also includes utility/helper classes used across the project.
 - **core** — The actual VR implementation and runtime logic.
-- **example** — A reference project to help you get started. You typically **should not** depend on this module.
+- **example** — A reference project to help you get started. You **should not** depend on this module.
 
 ## Entry point
 
