@@ -50,13 +50,34 @@ More details and integration examples are covered in the next pages of the **Sta
 
 ## Lifecycle
 
-First, your provider has to be initialized.
-If initialization was successful, its VRState will be "initialized".
-You should check if it is.
-Next, preRender(), render(), postRender() methods from VRProvider should be used in your app.
-In short, they do 
-It is necessary to send at least empty space for VR runtime to see your app is "active", otherwise it will be stuck in "initialized" state.
-So, if you want to optimize, u can send empty space when in "initialized" state, and wait for "active" state. 
-Don't make the rendering not happen at all while in "initialized" state.
+1. **Initialize the provider**  
+   Your `VRProvider` must be initialized before doing anything VR-related.
 
-If there is no issue, the VRState will be changed to "active" and it means your app is good and VR session is ready.
+2. **Sync state at the start of the app loop**  
+   After provider is initialized, call `syncState()` at the **very beginning** of your main loop.
+
+3. **When VR is active, call these methods in the following order**  
+   1. `syncState()`
+   2. `startFrame()`
+   3. `render()`
+   4. `postRender()`
+
+### Notes about `startFrame()`
+
+`startFrame()` will **pause your thread** until the next VR frame is available from the VR runtime.  
+In other words, it effectively controls the refresh rate. If your application already has its own frame timing / limiter, you should **disable it while in VR mode** to avoid fighting the VR runtime.
+
+### Focus handling (`isFocused`)
+
+In addition to `active`, there is a separate flag: `isFocused`.
+
+- `isFocused` will always be `false` if `active` is `false`.
+- When `isFocused` is `false`, the user is typically interacting with the VR runtime menu (not your app).
+
+It is **highly recommended** to limit rendering when `isFocused` is `false` (for example, don’t render VR hands/controllers while unfocused).
+
+### Destroying the VR session
+
+It is pretty simple, just call the method `destroy()` in VRProvider **after postRender() or before startFrame()**.
+
+You are free to initialize the VRProvider again using the same instance.
