@@ -59,7 +59,7 @@ More details and integration examples are covered in the next pages of the **Sta
 3. **When VR is active, call these methods in the following order**  
    1. `syncState()` - at the beginning of main loop
    2. `startFrame()` - at the beginning of main loop
-   3. `render()` - somewhere during rendering stage in your main loop
+   3. `render()` - somewhere during rendering stage in your main loop (where its convenient for your case)
    4. `postRender()` - up to you, its optional
 
 ### Notes about `startFrame()`
