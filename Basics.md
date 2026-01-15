@@ -13,29 +13,18 @@ AtumVR is split into three Gradle modules:
 
 ## Entry point
 
-The entry point of the library is `VRProvider`.
-
 ### `VRProvider`
 
-AtumVR is designed around provider implementations:
-
-- `VRProvider`
+AtumVR is designed around VRProvider implementations:
   - `XRProvider` (OpenXR)
   - `OpenVRProvider` *(planned)*
 
-`VRProvider` is an **abstract** class that manages the VR lifecycle and provides a unified pipeline for:
+It is an entry point for your application to manage VR.
 
-- rendering
-- input updates
-- VR state handling
-
-Your application integrates VR by creating a provider implementation based on XRProvider or OpenVRProvider(planned) and calling its pipeline methods in the correct order.
 
 ### `VRState`
 
 Each provider has an associated state object:
-
-- `VRState`
   - `XRState` (OpenXR)
   - `OpenVRState` *(planned)*
 
@@ -44,9 +33,9 @@ You’ll use it often, especially in applications that support both VR and non-V
 
 ### Implementing a provider
 
-To use AtumVR, you typically provide an implementation of `VRProvider` abstract class (XRProvider or OpenVRProvider(planned)) and wire it to your app
+To make your VRProvider implementation work properly,
 
-You will require to implement methods that create handler object for rendering, input and state, 
+you will require to implement methods that create handler object for rendering, input and state, 
 based on abstract classes from "core" module:
 
 - `XRRenderer`
