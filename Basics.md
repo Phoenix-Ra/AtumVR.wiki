@@ -1,25 +1,65 @@
 ## Contents
+
 1. [General](#general)
 2. [Main class](#main-class)
 
-
 ## General
 
-AtumVR has 3 modules: api, core, example. 
-Where API is used to determine how the code is organized and also a place for some useful utility and helper classes.
-Core is a module where the actual logic is.
-Example is a module that can be ignored as a dependency, its only goal is to help you get into the library.
+AtumVR is split into three Gradle modules:
 
+- **api** — Public-facing interfaces and structure. Also includes utility/helper classes used across the project.
+- **core** — The actual VR implementation and runtime logic.
+- **example** — A reference project to help you get started. You typically **should not** depend on this module.
 
 ## Main class
 
-VRProvider - XRProvider - OpenVRProvider(later)
-It is an abstract class that provides VR for you based on how you set it up. 
-It holds all VR related and has methods to handle VR pipeline (rendering and input update)
+The entry point of the library is `VRProvider`.
 
-Additionally, you should know about this one as well:
-VRState - XRState - OpenVRState(later)
-It is a part of VRProvider. 
-Gives you a current state of VR session (initialized, active, running, focused)
-It is the one that you will oftenly use especially in apps/games that are supporting both VR and non-VR environment.
+### `VRProvider` hierarchy
 
+AtumVR is designed around provider implementations:
+
+- `VRProvider`
+  - `XRProvider` (OpenXR)
+  - `OpenVRProvider` *(planned)*
+
+`VRProvider` is an **abstract** class that manages the VR lifecycle and provides a unified pipeline for:
+
+- rendering
+- input updates
+- session/state handling
+
+Your application integrates VR by creating a provider implementation based on XRProvider or OpenVRProvider(planned) and calling its pipeline methods in the correct order.
+
+### `VRState` hierarchy
+
+Each provider has an associated state object:
+
+- `VRState`
+  - `XRState` (OpenXR)
+  - `OpenVRState` *(planned)*
+
+`VRState` represents the current VR session status (for example: *initialized*, *active*, *running*, *focused*).  
+You’ll use it often, especially in applications that support both VR and non-VR modes.
+
+### Implementing a provider
+
+To use AtumVR, you typically provide an implementation of `VRProvider` abstract class (XRProvider or OpenVRProvider(planned))  and wire it to your app’s rendering and input systems.
+
+For OpenXR applications, you can use the default implementations from the `core` module, for example:
+
+- `XRRenderer`
+- `XRInputHandler`
+- `XRState`
+
+### Running the VR pipeline
+
+Once your provider is created and initialized, call these methods in the appropriate places in your render loop:
+
+- `preRender()`
+- `render()`
+- `postRender()`
+
+Make sure the provider is initialized **before** entering the render loop.
+
+More details and integration examples are covered in the next pages of the **Basics** section.
