@@ -29,7 +29,7 @@ Each provider has an associated VRState object:
   - `XRState` (OpenXR)
   - `OpenVRState` *(planned)*
 
-`VRState` represents the current VR session status (for example: *initialized*, *active*, *running*, *focused*).  
+`VRState` represents the current VR session status (for example: *initialized*, *active*, *focused*).  
 You’ll use it often, especially in applications that support both VR and non-VR modes.
 
 ### Implementing a provider
