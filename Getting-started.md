@@ -1,7 +1,7 @@
 **WIKI is in development, some topics might not be finished or missing**
 
 
-## Basics
+## Start
 
 - [Basics](https://github.com/Phoenix-Ra/AtumVR/wiki/Basics)
 
