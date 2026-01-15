@@ -1,6 +1,8 @@
 **WIKI is in development, some topics might not be finished or missing**
 
 
+This WIKI will help you to get into the AtumVR basics and give you some usage tips.
+
 ## Start
 
 - [Basics](https://github.com/Phoenix-Ra/AtumVR/wiki/Basics)
