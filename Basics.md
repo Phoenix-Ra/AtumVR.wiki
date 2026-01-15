@@ -27,7 +27,7 @@ AtumVR is designed around provider implementations:
 
 - rendering
 - input updates
-- session/state handling
+- VR state handling
 
 Your application integrates VR by creating a provider implementation based on XRProvider or OpenVRProvider(planned) and calling its pipeline methods in the correct order.
 
