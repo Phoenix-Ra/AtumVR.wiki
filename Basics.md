@@ -25,7 +25,7 @@ It is an entry point for your application to manage VR.
 
 ### `VRState`
 
-Each provider has an associated state object:
+Each provider has an associated VRState object:
   - `XRState` (OpenXR)
   - `OpenVRState` *(planned)*
 
@@ -48,3 +48,15 @@ Feel free to override any of their logic if needed
 More details and integration examples are covered in the next pages of the **Start** section.
 
 
+## Lifecycle
+
+First, your provider has to be initialized.
+If initialization was successful, its VRState will be "initialized".
+You should check if it is.
+Next, preRender(), render(), postRender() methods from VRProvider should be used in your app.
+In short, they do 
+It is necessary to send at least empty space for VR runtime to see your app is "active", otherwise it will be stuck in "initialized" state.
+So, if you want to optimize, u can send empty space when in "initialized" state, and wait for "active" state. 
+Don't make the rendering not happen at all while in "initialized" state.
+
+If there is no issue, the VRState will be changed to "active" and it means your app is good and VR session is ready.
