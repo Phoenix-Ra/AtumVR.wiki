@@ -2,6 +2,7 @@
 
 1. [How library is organized](#how-library-is-organized)
 2. [Entry point](#entry-point)
+3. [Lifecycle](#lifecycle)
 
 ## How library is organized
 
@@ -44,14 +45,6 @@ based on abstract classes from "core" module:
 
 Feel free to override any of their logic if needed
 
-### Running the VR pipeline
+More details and integration examples are covered in the next pages of the **Start** section.
 
-Once your provider is created and initialized, call these methods in the appropriate places in your render loop:
 
-- `preRender()`
-- `render()`
-- `postRender()`
-
-Make sure the provider is initialized **before** entering the render loop.
-
-More details and integration examples are covered in the next pages of the **Basics** section.
