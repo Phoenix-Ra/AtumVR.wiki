@@ -1,9 +1,9 @@
 ## Contents
 
-1. [General](#general)
+1. [How library is organized](#how-library-is-organized)
 2. [Main class](#main-class)
 
-## General
+## How library is organized
 
 AtumVR is split into three Gradle modules:
 
