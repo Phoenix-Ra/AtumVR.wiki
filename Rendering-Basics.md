@@ -31,7 +31,7 @@ our goal is to draw the scene on framebuffer texture for left and right eyes.
 XRScene is an abstract class we gonna extend from.
 
 It has some built in logic, but I highly suggest to override it, to have full control over this part.
-Otherwise, you can implement onInit() - to initialize shader for example. and renderEyeTexture(EyeType).
+Otherwise, you can just use built-in logic by implementing onInit() - to initialize shader for example. and renderEyeTexture(EyeType).
 
 
 
