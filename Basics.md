@@ -23,7 +23,7 @@ Use one of these abstract classes from **core** module:
 
 you will require to implement methods that create handlers for rendering, input and state.
 
-For OpenXR use these abstract classes:
+For OpenXR use these abstract classes for handlers:
 - `XRRenderer`
 - `XRInputHandler`
 - `XRState`
@@ -36,8 +36,8 @@ More details and integration examples are covered in the next pages of the **Sta
 ### VRState
 
 Each provider has an associated VRState object:
-  - `XRState` (OpenXR)
-  - `OpenVRState` *(planned)*
+  - `XRState` - OpenXR
+  - `OpenVRState` - OpenVR (planned in future releases)
 
 `VRState` represents the current VR session status (*initialized*, *active*, *focused*).  
 You’ll use it often, especially in applications that support both VR and non-VR modes.
