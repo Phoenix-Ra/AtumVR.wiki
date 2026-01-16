@@ -3,7 +3,7 @@
 
 This WIKI will help you to get into the AtumVR basics and give you some usage tips.
 
-It is highly suggested to check [example app](https://github.com/Phoenix-Ra/AtumVR/tree/master/atumvr-example/src/main/java/me/phoenixra/atumvr/example)
+It is highly recommended to check [example app](https://github.com/Phoenix-Ra/AtumVR/tree/master/atumvr-example/src/main/java/me/phoenixra/atumvr/example)
 
 ## Start
 
