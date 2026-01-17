@@ -13,7 +13,6 @@ It is highly recommended to check [example app](https://github.com/Phoenix-Ra/At
 
 - [Input Basics](https://github.com/Phoenix-Ra/AtumVR/wiki/Input-Basics)
 
-- [VR app example](https://github.com/Phoenix-Ra/AtumVR/wiki/VR-app-example)
 
 ## Digging deeper
 
