@@ -1,4 +1,3 @@
-# Rendering Basics
 
 This guide covers the essentials of setting up VR rendering with AtumVR. 
 
