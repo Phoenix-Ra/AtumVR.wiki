@@ -1,4 +1,3 @@
-# Advanced Rendering
 
 This page covers advanced rendering techniques for AtumVR.  Make sure you're familiar with [Rendering Basics](Rendering-Basics.md) first.
 
