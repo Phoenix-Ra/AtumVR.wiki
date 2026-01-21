@@ -49,9 +49,9 @@ You’ll use it often, especially in applications that support both VR and non-V
    Your `VRProvider` must be initialized before doing anything VR-related.
 
 2. **Sync state at the start of the app loop**  
-   After provider is initialized, call `syncState()` at the **very beginning** of your main loop.
+   When VRState indicates "*initialized*" is true, call `syncState()` at the **very beginning** of your main loop.
 
-3. **When VR is active, call these methods in the following order**  
+3. **When VRState indicates "*active*" is true, call these methods in the following order:**  
    1. `syncState()` - at the beginning of main loop
    2. `startFrame()` - at the beginning of main loop
    3. `render()` - somewhere during rendering stage in your main loop (where its convenient for your case)
@@ -62,14 +62,18 @@ You’ll use it often, especially in applications that support both VR and non-V
 `startFrame()` will **pause your thread** until the next VR frame is available from the VR runtime.  
 In other words, it effectively controls the refresh rate. If your application already has its own frame timing / limiter, you should **disable it while in VR mode** to avoid fighting the VR runtime.
 
-### Focus handling (`isFocused`)
+### Focus handling
 
-In addition to `active`, there is a separate flag: `isFocused`.
+In addition to `active`, there is a separate flag: `focused`.
 
-- `isFocused` will always be `false` if `active` is `false`.
-- When `isFocused` is `false`, the user is typically interacting with the VR runtime menu (not your app).
+When true, it means the user is interacting with your app in VR
 
-It is **highly recommended** to limit rendering when `isFocused` is `false` (for example, don’t render VR hands/controllers while unfocused).
+If false, it may mean:
+
+-  VR is not active
+-  The user is interacting with the VR runtime menu or something else not related to your app in VR.
+
+It is **highly recommended** to limit rendering when `focused` is `false` (for example, don’t render VR hands/controllers while unfocused).
 
 ### Destroying the VR session
 
