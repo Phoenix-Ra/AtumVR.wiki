@@ -1,37 +1,163 @@
+# Rendering Basics
+
+This guide covers the essentials of setting up VR rendering with AtumVR. 
+
 ## Contents
 
-1. [Setting up handler](#setting-up-handler)
-2. [Scene](#scene)
+1. [Setting Up the Renderer](#setting-up-the-renderer)
+2. [Creating a VR Scene](#creating-a-vr-scene)
+3. [Eye Cameras](#eye-cameras)
+4. [Textures](#textures)
 
-### Setting up handler
+---
 
-Lets make a renderer for your VRProvider.
+## Setting Up the Renderer
 
-Its actually pretty simple.
+To render VR content, create a class that extends `XRRenderer`.
 
-Create a class ExampleVRRenderer(call it however you want).
-Then, make it extend XRRenderer.
-Then, create its instance inside createRenderer() method of VRProvider.
+### Create Your Renderer
 
-XRRenderer already does most of the work, 
-it only needs Scene object from you that will actually render you VR scene.
-Also, you need to setup OpenGL context.
-you can use built-in method to create OpenGL context for you using setupGLContext().
- Has to be used inside createRenderer() method of VRProvider.
-Otherwise, you will have to override getWindowHandle() and provide your app's window handle.
+```java
+public class ExampleVRRenderer extends XRRenderer {
+    private VRScene vrScene;
+    
+    public ExampleVRRenderer(XRProvider provider) {
+        super(provider);
+    }
 
+    @Override
+    public void onInit() throws Throwable {
+        vrScene = new ExampleScene(this);
+        vrScene.init();
+    }
 
+    @Override
+    protected XRTexture createTexture(int width, int height, int textureId, int index) {
+        return new XRTexture(width, height, textureId, index);
+    }
 
-### Scene
+    @Override
+    public VRScene getCurrentScene() {
+        return vrScene;
+    }
+}
+```
 
-Now lets make a VR scene.
+### Register in Your VRProvider
 
-our goal is to draw the scene on framebuffer texture for left and right eyes.
+```java
+@Override
+public @NotNull XRRenderer createRenderer() {
+    ExampleVRRenderer renderer = new ExampleVRRenderer(this);
+    renderer.setupGLContext(); // Creates OpenGL context if you don't have one
+    return renderer;
+}
+```
 
-XRScene is an abstract class we gonna extend from.
+The base `XRRenderer` handles frame timing, swapchain management, and view tracking automatically.
 
-It has some built in logic, but I highly suggest to override it, to have full control over this part.
-Otherwise, you can just use built-in logic by implementing onInit() - to initialize shader for example. and renderEyeTexture(EyeType).
+---
 
+## Creating a VR Scene
 
+The scene renders your actual VR content.  Extend `XRScene` and implement the required methods.
 
+```java
+public class ExampleScene extends XRScene {
+    private VRShaderProgram shaderProgram;
+    
+    public ExampleScene(XRRenderer vrRenderer) {
+        super(vrRenderer);
+    }
+
+    @Override
+    public void onInit() {
+        // Initialize shaders and resources
+        shaderProgram = new VRShaderProgram(getVrRenderer().getVrProvider());
+        shaderProgram.bindVertexShader("shaders/vertex. vsh");
+        shaderProgram.bindFragmentShader("shaders/fragment.fsh");
+        shaderProgram.finishShader();
+    }
+
+    @Override
+    public void updateEyeTexture(@NotNull EyeType eyeType) {
+        // Called twice per frame - once for each eye
+        shaderProgram.useShader();
+        
+        XREyeCamera camera = (eyeType == EyeType. LEFT) 
+            ? getLeftEyeCamera() 
+            : getRightEyeCamera();
+        
+        // Use camera matrices for rendering
+        shaderProgram.setUniform("projection", camera.getProjectionMatrix());
+        shaderProgram.setUniform("view", camera.getViewMatrix());
+        
+        // Render your objects here
+        
+        GL30.glUseProgram(0);
+    }
+    
+    @Override
+    public void destroy() {
+        if (shaderProgram != null) {
+            shaderProgram. destroy();
+        }
+    }
+}
+```
+
+The built-in `render()` method handles framebuffer binding and clearing for each eye.
+
+---
+
+## Eye Cameras
+
+`XRScene` provides `leftEyeCamera` and `rightEyeCamera` that update automatically each frame.
+
+### Using Eye Cameras
+
+```java
+XREyeCamera camera = (eyeType == EyeType.LEFT) 
+    ? getLeftEyeCamera() 
+    : getRightEyeCamera();
+
+Matrix4f view = camera.getViewMatrix();        // Based on HMD position/rotation
+Matrix4f projection = camera. getProjectionMatrix(); // Based on HMD field of view
+```
+
+### Custom Clip Distances
+
+Override `setupCamera()` to change the default near/far clip distances (0.02 to 100):
+
+```java
+@Override
+protected void setupCamera() {
+    float near = 0.1f;
+    float far = 500.0f;
+    
+    getLeftEyeCamera().updateProjectionMatrix(EyeType. LEFT, near, far);
+    getLeftEyeCamera().updateViewMatrix(EyeType.LEFT);
+    
+    getRightEyeCamera().updateProjectionMatrix(EyeType.RIGHT, near, far);
+    getRightEyeCamera().updateViewMatrix(EyeType.RIGHT);
+}
+```
+
+---
+
+## Textures
+
+AtumVR uses `XRTexture` for VR framebuffers. The renderer creates textures for both eyes automatically.
+
+### Accessing Eye Textures
+
+```java
+XRTexture leftEye = vrRenderer.getTextureLeftEye();
+XRTexture rightEye = vrRenderer.getTextureRightEye();
+
+// Each texture provides: 
+int fbo = leftEye.getFrameBufferId();  // Framebuffer to bind for rendering
+int tex = leftEye.getTextureId();      // OpenGL texture ID
+```
+
+> **Note:** The built-in `XRScene. render()` already handles framebuffer binding.  You only need direct access for custom rendering pipelines.
