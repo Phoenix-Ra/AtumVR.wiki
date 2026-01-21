@@ -35,7 +35,7 @@ More details and integration examples are covered in the next pages of the **Sta
 
 ### VRState
 
-Each provider has an associated VRState object:
+VR Provider has an associated VRState object:
   - `XRState` - OpenXR
   - `OpenVRState` - OpenVR (planned in future releases)
 
