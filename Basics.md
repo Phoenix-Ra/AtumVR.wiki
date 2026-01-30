@@ -12,7 +12,12 @@ AtumVR is split into three Gradle modules:
 - **core** — The actual VR implementation and runtime logic.
 - **example** — A reference project to help you get started. You **should not** depend on this module.
 
+
+
 ## Entry point
+
+<img width="1008" height="823" alt="image" src="https://github.com/user-attachments/assets/9e39a24c-dedd-4a41-bfb2-d24214f3c511" />
+
 
 **VRProvider** is an entry point for your application to manage VR
 
